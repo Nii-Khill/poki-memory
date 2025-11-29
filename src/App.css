@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarante&family=Caesar+Dressing&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Amarante", serif;}
+
+body{
+   background-image: url(https://images6.alphacoders.com/613/thumb-1920-613932.png);
+   
+}
+
+.card-container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+ 
+}
+
+.card-header h1 {
+  color: #ff1c1c; 
+  font-size: 2.2rem;
+  margin-bottom: 5px;
+  text-shadow: 2px 2px #fcd000; 
+}
+
+
+.card-header p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px #fcd000;
+  color: #ff1c1c;
+  font-weight: bold;
+}
+
+.card-score p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: end;
+  text-shadow: 2px 2px #fcd000;
+  color: #ff1c1c;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card-container-information {
+  background: #fff;
+  border: 2px solid #ffcb05; 
+  border-radius: 12px;
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background-color: #F2720C;
+}
+
+.card-container-information:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card-container-information img {
+  width: 200px;
+  height: 300px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.card-container-information p {
+  text-transform: uppercase;
+  color: #fdd50e;
+  font-size: 20px;
+}
